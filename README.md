@@ -86,7 +86,7 @@ run_tests
 run_fault_tests
 ```
 
-Result on the author's machine: `10/10 PASS` on both versions, and the fault table above.
+Result on the author's machine (MATLAB R2024a): `10/10 PASS` on both versions, saved in `tests/test_results_sls_monitor.txt` and `tests/test_results_sls_monitor_v2.txt`, and the fault table above in `tests/fault_results_*.csv`.
 
 ## Repository layout
 
@@ -100,8 +100,9 @@ Result on the author's machine: `10/10 PASS` on both versions, and the fault tab
 │   ├── build_top_level.m  Wires inputs, outputs and the stopping distance block
 │   └── add_debounce.m     Creates version 2 from version 1
 ├── tests/
-│   ├── run_tests.m        Scenarios T1 to T10 with PASS/FAIL
-│   ├── run_fault_tests.m  Scenarios F1 to F7, writes the result CSV files
+│   ├── run_tests.m        Scenarios T1 to T10 with PASS/FAIL, writes test_results_*.txt
+│   ├── run_fault_tests.m  Scenarios F1 to F7, writes fault_results_*.csv
+│   ├── test_results_*.txt Saved output of T1 to T10 for both versions
 │   └── fault_results_*.csv
 └── screenshots/
 ```

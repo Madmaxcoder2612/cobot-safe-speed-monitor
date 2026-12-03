@@ -1,0 +1,12 @@
+Model: sls_monitor   MATLAB 2024a
+PASS  T1 both slow -> Normal, stop=0
+PASS  T2 ramp -> Warning from 225, stop=0
+PASS  T3 over limit -> SafeStop, latched
+PASS  T4 diff 40 -> Fault, stop=1
+PASS  T5 channel stuck at 0 -> Fault
+PASS  T6 reset ignored at speed, accepted at standstill
+PASS  T7 boundaries 250 / 250.1 / diff 30 / diff 30.1
+PASS  T8 stopping distance at 250 mm/s = 30.2 mm
+PASS  T9 255/230 -> SafeStop (max, not average)
+PASS  T10 reset from Fault, then Fault again
+10/10 PASS

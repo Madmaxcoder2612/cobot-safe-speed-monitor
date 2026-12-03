@@ -87,7 +87,7 @@ Goal: show what the monitor detects, what it reports falsely and what it cannot 
 
 ### Results (MATLAB R2024a)
 
-T1 to T10: 10/10 PASS on version 1 and on version 2.
+T1 to T10: 10/10 PASS on version 1 and on version 2 (saved in `tests/test_results_sls_monitor.txt` and `tests/test_results_sls_monitor_v2.txt`).
 
 | Scenario | v1 (no debounce) | v2 (20 ms debounce) |
 |---|---|---|

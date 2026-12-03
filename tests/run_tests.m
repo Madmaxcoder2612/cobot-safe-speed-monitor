@@ -77,11 +77,17 @@ results(end+1,:) = {'T10 reset from Fault, then Fault again', ok};
 
 % ---- report ----
 npass = 0;
+fid = fopen(['test_results_' mdl '.txt'],'w');
+fprintf(fid,'Model: %s   MATLAB %s\n', mdl, version('-release'));
 for k = 1:size(results,1)
     if results{k,2}, s = 'PASS'; npass = npass+1; else, s = 'FAIL'; end
     fprintf('%s  %s\n', s, results{k,1});
+    fprintf(fid,'%s  %s\n', s, results{k,1});
 end
 fprintf('%d/%d PASS\n', npass, size(results,1));
+fprintf(fid,'%d/%d PASS\n', npass, size(results,1));
+fclose(fid);
+disp('Results also written to test_results_<model>.txt in this folder.');
 
 % ---- helper ----
 function r = runcase(mdl, T, fA, fB, fR)
