@@ -1,0 +1,11 @@
+# MATLAB / Simulink temporary files
+slprj/
+*.slxc
+*.autosave
+*.asv
+*.mat
+*.log
+# local backups made by the build scripts
+*_backup*.slx
+# private working notes
+LINKEDIN_DRAFT.*

@@ -1,0 +1,8 @@
+id,description,outcome,first_stop_s,final_state,expected,as_expected
+F1,"noise +-5 mm/s on both channels at 100 mm/s",Correct (no alarm),NaN,0,Correct (no alarm),1
+F2,"noise +-20 mm/s on both channels at 240 mm/s",False alarm,0.001,3,False alarm,1
+F3,"channel B dropout 5 ms at 100 mm/s",Detected,0.500,3,Detected,1
+F4,"channel B delayed 50 ms during a 2000 mm/s2 ramp",Detected,0.016,3,Detected,1
+F5,"channel A stuck at 200 mm/s, true speed falls to 0",Detected,1.150,3,Detected,1
+F6,"channel B drifts +4 mm/s per s at 100 mm/s",Detected,7.501,3,Detected,1
+F7,"both channels read 20 % low, true speed 300 mm/s",Missed,NaN,1,Missed,1
